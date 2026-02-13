@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Album</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to bottom, #000000, #0d0d1a);
+    color: white;
+    text-align: center;
+}
+
+/* Header */
+header {
+    padding: 40px 20px 10px 20px;
+}
+
+header h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+    background: linear-gradient(90deg, #6a5cff, #a855f7);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+header p {
+    color: #bbbbbb;
+    max-width: 600px;
+    margin: auto;
+    font-size: 15px;
+}
+
+/* Album Grid */
+.album-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 700px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+.album-gallery img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 0 25px rgba(120, 90, 255, 0.4);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.album-gallery img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 35px rgba(168, 85, 247, 0.6);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .album-gallery {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>Our Album</h1>
+    <p>A little collection of moments and memories </p>
+</header>
+
+<div class="album-gallery">
+    <img src="image.jpeg" alt="Memory 1">
+    <img src="image2.jpeg" alt="Memory 2">
+    <img src="tots.png" alt="Memory 3">
+    <img src="image4.png" alt="Memory 4">
+    <img src="image5.png" alt="Memory 5">
+    <img src="image6.png" alt="Memory 6">
+    <img src="image7.jpeg" alt="Memory 7">
+    <img src="image8.jpeg" alt="Memory 8">
+    <img src="image9.jpeg" alt="Memory 9">
+    <img src="image10.jpeg" alt="Memory 10">
+</div>
+
+</body>
+</html>
